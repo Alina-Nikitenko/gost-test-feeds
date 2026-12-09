@@ -1,0 +1,2255 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gost>
+  <products>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 001)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 001)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-001</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 002)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 002)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-002</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 003)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 003)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-003</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 004)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 004)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-004</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 005)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 005)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-005</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 006)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 006)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-006</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 007)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 007)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-007</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 008)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 008)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-008</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 009)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 009)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-009</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 010)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 010)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-010</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 011)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 011)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-011</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 012)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 012)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-012</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 013)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 013)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-013</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 014)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 014)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-014</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 015)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 015)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-015</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 016)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 016)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-016</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 017)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 017)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-017</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 018)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 018)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-018</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 019)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 019)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-019</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 020)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 020)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-020</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 021)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 021)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-021</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 022)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 022)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-022</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 023)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 023)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-023</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 024)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 024)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-024</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 025)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 025)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-025</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 026)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 026)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-026</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 027)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 027)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-027</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 028)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 028)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-028</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 029)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 029)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-029</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 030)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 030)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-030</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 031)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 031)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-031</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 032)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 032)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-032</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 033)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 033)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-033</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 034)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 034)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-034</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 035)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 035)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-035</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 036)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 036)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-036</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 037)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 037)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-037</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 038)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 038)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-038</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 039)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 039)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-039</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 040)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 040)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-040</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 041)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 041)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-041</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 042)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 042)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-042</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 043)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 043)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-043</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 044)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 044)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-044</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 045)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 045)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-045</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 046)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 046)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-046</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 047)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 047)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-047</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 048)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 048)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-048</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 049)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 049)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-049</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 050)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 050)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-050</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 051)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 051)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-051</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 052)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 052)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-052</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 053)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 053)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-053</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 054)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 054)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-054</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 055)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 055)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-055</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 056)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 056)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-056</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 057)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 057)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-057</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 058)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 058)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-058</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 059)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 059)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-059</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 060)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 060)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-060</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 061)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 061)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-061</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 062)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 062)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-062</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 063)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 063)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-063</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 064)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 064)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-064</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 065)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 065)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-065</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 066)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 066)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-066</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 067)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 067)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-067</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 068)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 068)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-068</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 069)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 069)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-069</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 070)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 070)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-070</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 071)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 071)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-071</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 072)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 072)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-072</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 073)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 073)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-073</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 074)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 074)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-074</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 075)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 075)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-075</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 076)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 076)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-076</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 077)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 077)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-077</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 078)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 078)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-078</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 079)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 079)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-079</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 080)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 080)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-080</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 081)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 081)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-081</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 082)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 082)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-082</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 083)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 083)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-083</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 084)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 084)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-084</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 085)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 085)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-085</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 086)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 086)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-086</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 087)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 087)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-087</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 088)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 088)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-088</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 089)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 089)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-089</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 090)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 090)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-090</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 091)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 091)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-091</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 092)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 092)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-092</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 093)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 093)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-093</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 094)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 094)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-094</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 095)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 095)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-095</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 096)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 096)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-096</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 097)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 097)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-097</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 098)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 098)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-098</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка гіпсова фінішна Knauf HP Finish, 25 кг (QA 099)</name>
+      <name locale="ru">Шпаклевка гипсовая финишная Knauf HP Finish, 25 кг (QA 099)</name>
+      <description locale="uk">Суха гіпсова суміш для фінішного вирівнювання стін і стель усередині приміщень. Перед нанесенням суміш потрібно змішати з водою. Фасування — мішок 25 кг.</description>
+      <description locale="ru">Сухая гипсовая смесь для финишного выравнивания стен и потолков внутри помещений. Перед нанесением смесь нужно смешать с водой. Фасовка — мешок 25 кг.</description>
+      <external_id>QA-XML-AI-261209-099</external_id>
+      <picture>https://api.gost.ua/storage/66413/conversions/5ce8c2f3-3969-4b14-b915-7e1f2828fbee-7afc0235308b5eba18c64f64efeee603-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">фінішна</filter>
+      <filter id="9ffe88b2-f5e9-4d64-a077-deb1d9c357a0">гіпсова</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">потребує приготування</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">мішок</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="310.00" discount_price="294.50" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Шпаклівка для дерева TRIORA, дуб, 0,8 кг (QA 100)</name>
+      <name locale="ru">Шпаклевка для дерева TRIORA, дуб, 0,8 кг (QA 100)</name>
+      <description locale="uk">Готова шпаклівка кольору дуба для заповнення подряпин і невеликих заглиблень на дерев’яних поверхнях. Підходить для внутрішніх і зовнішніх робіт. Фасування — банка 0,8 кг.</description>
+      <description locale="ru">Готовая шпаклевка цвета дуба для заполнения царапин и небольших углублений на деревянных поверхностях. Подходит для внутренних и наружных работ. Фасовка — банка 0,8 кг.</description>
+      <external_id>QA-XML-AI-261209-100</external_id>
+      <picture>https://api.gost.ua/storage/221545/conversions/b7db0533-b784-4836-a7da-945a9a6971dd-a9311476aa7b623a5c97951aaf4e95d5-webp.webp</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">TRIORA</filter>
+      <filter id="a01c4567-b834-49dc-b65e-3eaa63e7d5eb">Для внутрішніх і зовнішніх робіт</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">універсальна</filter>
+      <filter id="a024deb0-3254-410a-b6b1-3e9d01497b04">для дерева</filter>
+      <filter id="a00685c2-fdbc-4127-8ff4-b8b299cc0f09">готова до застосування</filter>
+      <filter id="a01c7a57-ba3f-4618-a7d2-506012263e80">дуб</filter>
+      <filter id="9ff8781b-093a-4d36-a8ab-9554d6b5a6e7">банка</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="94.00" discount_price="89.30" />
+      </regions>
+    </item>
+  </products>
+</gost>
