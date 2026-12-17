@@ -1,0 +1,740 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gost>
+  <products>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото RAW № [001]</name>
+      <name locale="ru">QA GOST-706 — фото RAW № [001]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-001</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/№33-2000-ml-1@0.5x-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото RAW ’ [002]</name>
+      <name locale="ru">QA GOST-706 — фото RAW ’ [002]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-002</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2022/08/men’s-essentials-set-sh-1-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="209.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото URL уже закодовано [003]</name>
+      <name locale="ru">QA GOST-706 — фото URL уже закодовано [003]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-003</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/%E2%84%9633-2000-ml-1@0.5x-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="210.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Звичайний URL [004]</name>
+      <name locale="ru">QA GOST-706 — фото Звичайний URL [004]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-004</external_id>
+      <picture>https://placehold.co/800x800/png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="211.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото URL із query параметрами [005]</name>
+      <name locale="ru">QA GOST-706 — фото URL із query параметрами [005]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-005</external_id>
+      <picture>https://placehold.co/800x800/png?text=GOST706&amp;w=800</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="212.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Кирилиця [101]</name>
+      <name locale="ru">QA GOST-706 — фото Кирилиця [101]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-101</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/фото-товару.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="318.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Українські літери [102]</name>
+      <name locale="ru">QA GOST-706 — фото Українські літери [102]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-102</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/їжак-ґанок-є.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="319.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Пробіли [103]</name>
+      <name locale="ru">QA GOST-706 — фото Пробіли [103]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-103</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/photo test 1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="320.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото № та кирилиця [104]</name>
+      <name locale="ru">QA GOST-706 — фото № та кирилиця [104]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-104</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/№15-набір.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="321.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Типографський апостроф [105]</name>
+      <name locale="ru">QA GOST-706 — фото Типографський апостроф [105]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-105</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/men’s-set.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="322.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Лапки «» [106]</name>
+      <name locale="ru">QA GOST-706 — фото Лапки «» [106]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-106</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/набір-«люкс».jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="323.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Лапки “” [107]</name>
+      <name locale="ru">QA GOST-706 — фото Лапки “” [107]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-107</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/set-“premium”.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="324.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Тире – та — [108]</name>
+      <name locale="ru">QA GOST-706 — фото Тире – та — [108]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-108</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/set–1—2.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="325.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Три крапки … [109]</name>
+      <name locale="ru">QA GOST-706 — фото Три крапки … [109]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-109</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/sale….jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="326.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Градус та множення [110]</name>
+      <name locale="ru">QA GOST-706 — фото Градус та множення [110]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-110</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/30°-20×30.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="327.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото ASCII апостроф [111]</name>
+      <name locale="ru">QA GOST-706 — фото ASCII апостроф [111]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-111</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/men's-set.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="328.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Розділові ASCII [112]</name>
+      <name locale="ru">QA GOST-706 — фото Розділові ASCII [112]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-112</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/set(1)+bag&amp;box,new!.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="329.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото @ [113]</name>
+      <name locale="ru">QA GOST-706 — фото @ [113]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-113</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/photo@2x.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="330.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Змішані спецсимволи [114]</name>
+      <name locale="ru">QA GOST-706 — фото Змішані спецсимволи [114]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-114</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/Набір №3 – «люкс» men’s 20×30.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="331.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [201]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [201]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-201</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2022/02/№24-sh.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [202]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [202]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-202</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2022/02/№06-shop.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [203]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [203]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-203</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2022/02/№012-sh.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [204]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [204]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-204</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2022/02/№35-sh.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [205]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [205]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-205</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2023/10/№352l35500ml-sh.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [206]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [206]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-206</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/№22100-ml.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [207]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [207]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-207</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/№33-nabir.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [208]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [208]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-208</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/№34-nabir.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [209]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [209]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-209</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/№11-5002000-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [210]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [210]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-210</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/04/№21-5002000-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [211]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [211]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-211</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/04/№3-sh2-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas № [212]</name>
+      <name locale="ru">QA GOST-706 — Blanidas № [212]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-212</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/07/№12-500-ml-smoked-sugar-sh.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas тире [213]</name>
+      <name locale="ru">QA GOST-706 — Blanidas тире [213]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-213</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2025/03/nabir_mylo_ta_krem_dlya_ruk_–_citrus__santal_zaoshhadzhuvalnyj_sh.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — Blanidas тире [214]</name>
+      <name locale="ru">QA GOST-706 — Blanidas тире [214]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-214</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2025/03/nabir_z_refilom_mylo_dlya_ruk_–_citrus__santal_sh.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — закодована кирилиця [301]</name>
+      <name locale="ru">QA GOST-706 — закодована кирилиця [301]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-301</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/%D1%84%D0%BE%D1%82%D0%BE-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — закодований пробіл [302]</name>
+      <name locale="ru">QA GOST-706 — закодований пробіл [302]</name>
+      <description locale="uk">Тест GOST-706. Не продавати. Перевірка імпорту фото та повторного імпорту.</description>
+      <description locale="ru">Тест GOST-706. Не продавать. Проверка импорта фото.</description>
+      <external_id>QA-GOST706-261217-GH-302</external_id>
+      <picture>https://raw.githubusercontent.com/Alina-Nikitenko/qa-test-images/main/photo%20test%201.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+  </products>
+</gost>
