@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gost>
+  <products>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото RAW № [001]</name>
+      <name locale="ru">QA GOST-706 — фото RAW № [001]</name>
+      <description locale="uk">ТЕСТОВИЙ, НЕ ПРОДАВАТИ. GOST-706. Початковий URL із символом №; має завантажуватись без помилки фото. Прогін V1.</description>
+      <description locale="ru">ТЕСТОВЫЙ, НЕ ПРОДАВАТЬ. GOST-706. Прогон V1.</description>
+      <external_id>QA-GOST706-261217-001</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/№33-2000-ml-1@0.5x-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="208.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото RAW ’ [002]</name>
+      <name locale="ru">QA GOST-706 — фото RAW ’ [002]</name>
+      <description locale="uk">ТЕСТОВИЙ, НЕ ПРОДАВАТИ. GOST-706. Початковий URL із типографським апострофом; має завантажуватись. Прогін V1.</description>
+      <description locale="ru">ТЕСТОВЫЙ, НЕ ПРОДАВАТЬ. GOST-706. Прогон V1.</description>
+      <external_id>QA-GOST706-261217-002</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2022/08/men’s-essentials-set-sh-1-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="209.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото URL уже закодовано [003]</name>
+      <name locale="ru">QA GOST-706 — фото URL уже закодовано [003]</name>
+      <description locale="uk">ТЕСТОВИЙ, НЕ ПРОДАВАТИ. GOST-706. Не кодувати % повторно, не отримати %25E2. Прогін V1.</description>
+      <description locale="ru">ТЕСТОВЫЙ, НЕ ПРОДАВАТЬ. GOST-706. Прогон V1.</description>
+      <external_id>QA-GOST706-261217-003</external_id>
+      <picture>https://blanidas.shop/wp-content/uploads/2024/02/%E2%84%9633-2000-ml-1@0.5x-1.png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="210.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото Звичайний URL [004]</name>
+      <name locale="ru">QA GOST-706 — фото Звичайний URL [004]</name>
+      <description locale="uk">ТЕСТОВИЙ, НЕ ПРОДАВАТИ. GOST-706. Регресія: звичайний URL без спецсимволів. Прогін V1.</description>
+      <description locale="ru">ТЕСТОВЫЙ, НЕ ПРОДАВАТЬ. GOST-706. Прогон V1.</description>
+      <external_id>QA-GOST706-261217-004</external_id>
+      <picture>https://placehold.co/800x800/png</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="211.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — фото URL із query параметрами [005]</name>
+      <name locale="ru">QA GOST-706 — фото URL із query параметрами [005]</name>
+      <description locale="uk">ТЕСТОВИЙ, НЕ ПРОДАВАТИ. GOST-706. Не ламати ? і &amp; у query, фото має завантажитися. Прогін V1.</description>
+      <description locale="ru">ТЕСТОВЫЙ, НЕ ПРОДАВАТЬ. GOST-706. Прогон V1.</description>
+      <external_id>QA-GOST706-261217-005</external_id>
+      <picture>https://placehold.co/800x800/png?text=GOST706&amp;w=800</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="212.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — кирилиця [101]</name>
+      <name locale="ru">QA GOST-706 — кириллица [101]</name>
+      <description locale="uk">QA GOST-706. кирилиця. Filebin: фото-товару.jpg. DEV only.</description>
+      <description locale="ru">QA GOST-706. кириллица. Filebin: фото-товару.jpg. DEV only.</description>
+      <external_id>QA-GOST706-261217-101</external_id>
+      <picture>https://filebin.net/qfmyv5etu5fvwvfv/фото-товару.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="318.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — пробіли [103]</name>
+      <name locale="ru">QA GOST-706 — пробелы [103]</name>
+      <description locale="uk">QA GOST-706. пробіли. Filebin: photo test 1.jpg. DEV only.</description>
+      <description locale="ru">QA GOST-706. пробелы. Filebin: photo test 1.jpg. DEV only.</description>
+      <external_id>QA-GOST706-261217-103</external_id>
+      <picture>https://filebin.net/qfmyv5etu5fvwvfv/photo test 1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="320.00" />
+      </regions>
+    </item>
+    <item category_id="a01a54c9-3c14-45b4-92a1-93a71f377000">
+      <name locale="uk">QA GOST-706 — дужки, плюс і кома [112]</name>
+      <name locale="ru">QA GOST-706 — скобки, плюс и запятая [112]</name>
+      <description locale="uk">QA GOST-706. дужки, плюс і кома. Filebin: set(1)+bag_box,new_.jpg. DEV only.</description>
+      <description locale="ru">QA GOST-706. скобки, плюс и запятая. Filebin: set(1)+bag_box,new_.jpg. DEV only.</description>
+      <external_id>QA-GOST706-261217-112</external_id>
+      <picture>https://filebin.net/qfmyv5etu5fvwvfv/set(1)+bag_box,new_.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>9017801000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>0.35</weight>
+      <height>6</height>
+      <width>8</width>
+      <length>18</length>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="329.00" />
+      </regions>
+    </item>
+  </products>
+</gost>
