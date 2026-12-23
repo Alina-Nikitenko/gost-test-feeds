@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gost>
+  <products>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 01</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 01</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-01</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Alpina</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">для стелі</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">5</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 02</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 02</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-02</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Alpina</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">для стелі</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">5</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 03</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 03</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-03</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">alpina</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">Для стелі</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">5</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 04</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 04</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-04</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">ALPINA</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">ДЛЯ СТЕЛІ</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">5</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 05</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 05</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-05</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff"> Alpina </filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b"> для стелі </filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59"> 5 </filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 06</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 06</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-06</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Alpina</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">для  стелі</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">5</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 07</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 07</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-07</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Ceresit</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">для стін</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">10</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 08</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 08</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-08</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Ceresit</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">для стін</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">10</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 09</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 09</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-09</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">CERESIT</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">ДЛЯ СТІН</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">10</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
+      <name locale="uk">Тестова шпаклівка XML дублі 10</name>
+      <name locale="ru">Тестовая шпаклевка XML дубли 10</name>
+      <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
+      <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
+      <external_id>QA-XML-DUP-20261223-10</external_id>
+      <picture>https://example.com/photos/sample-1.jpg</picture>
+      <unit_code>piece</unit_code>
+      <package_quantity>1</package_quantity>
+      <min_order_packages>1</min_order_packages>
+      <uktzed>3214109000</uktzed>
+      <imported>0</imported>
+      <is_custom_order>0</is_custom_order>
+      <weight>1.5</weight>
+      <height>10</height>
+      <width>10</width>
+      <length>20</length>
+      <filter id="a038d5af-483e-4550-bf6a-b205a8b170ff">Knauf</filter>
+      <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">стартова</filter>
+      <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">15</filter>
+      <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+  </products>
+</gost>
