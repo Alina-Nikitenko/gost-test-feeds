@@ -7,7 +7,6 @@
       <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
       <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
       <external_id>QA-XML-DUP-20261223-01</external_id>
-      <picture>https://upload.wikimedia.org/wikipedia/commons/3/3f/JPEG_example_flower.jpg</picture>
       <unit_code>piece</unit_code>
       <package_quantity>1</package_quantity>
       <min_order_packages>1</min_order_packages>
@@ -31,7 +30,6 @@
       <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
       <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
       <external_id>QA-XML-DUP-20261223-02</external_id>
-      <picture>https://upload.wikimedia.org/wikipedia/commons/3/3f/JPEG_example_flower.jpg</picture>
       <unit_code>piece</unit_code>
       <package_quantity>1</package_quantity>
       <min_order_packages>1</min_order_packages>
@@ -55,7 +53,6 @@
       <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
       <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
       <external_id>QA-XML-DUP-20261223-03</external_id>
-      <picture>https://upload.wikimedia.org/wikipedia/commons/3/3f/JPEG_example_flower.jpg</picture>
       <unit_code>piece</unit_code>
       <package_quantity>1</package_quantity>
       <min_order_packages>1</min_order_packages>
@@ -79,7 +76,6 @@
       <description locale="uk">Тест перевірки дублювання значень фільтрів при імпорті.</description>
       <description locale="ru">Тест проверки дублирования значений фильтров при импорте.</description>
       <external_id>QA-XML-DUP-20261223-04</external_id>
-      <picture>https://upload.wikimedia.org/wikipedia/commons/3/3f/JPEG_example_flower.jpg</picture>
       <unit_code>piece</unit_code>
       <package_quantity>1</package_quantity>
       <min_order_packages>1</min_order_packages>
@@ -94,3 +90,7 @@
       <filter id="a026f2da-c853-4b44-8eef-1698d4f7153b">ДЛЯ СТЕЛІ</filter>
       <filter id="a0205ab5-dde4-451a-a006-b57239ee4b59">5</filter>
       <regions>
+        <region id="9f334d83-f150-4fd2-8254-ffe560e2f194" available="1" price="1000.00" discount_price="899.00" />
+      </regions>
+    </item>
+    <item category_id="9f378919-79e6-4baa-bfe3-f840bd1f8709">
